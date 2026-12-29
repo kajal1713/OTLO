@@ -28,3 +28,5 @@ Copy each result into the "Onboarding v2" sheet using the OB number.
 - pages.py: screen texts and locators (fix locators here)
 - test_onboarding.py: the test cases, named by OB number
 - conftest.py: browser and login setup
+
+## Hello, Viral Here.
