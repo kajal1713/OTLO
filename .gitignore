@@ -1,0 +1,16 @@
+# Login data: never upload these
+otlo-profile/
+auth.json
+
+# Results and screen captures (can contain your name or email)
+screenshots/
+collected/
+collected_screens.zip
+page_details.txt
+report.html
+
+# Developer's data: share only if your team allows it
+*.csv
+
+__pycache__/
+.pytest_cache/
